@@ -1,0 +1,7 @@
+{
+  "name": "landing-page",
+  "compatibility_date": "2026-12-24",
+  "assets": { "directory": "./public" },
+  // Obrigatório para a Cloudflare publicar a versão de teste de cada branch
+  "previews": {}
+}
